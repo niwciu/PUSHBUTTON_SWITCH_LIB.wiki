@@ -1,11 +1,28 @@
 # PUSHBUTTON_SWITCH_LIB - simple cross-platform C library
 
-The `PUSHBUTTON_SWITCH_LIB` is a simple cross-platform C library providing interfaces for pushbuttons and two-state switches (two-state input signals). It includes features such as debouncing, repetition functionality for pushbuttons, and state management for switches.
+The `PUSHBUTTON_SWITCH_LIB` is a simple cross-platform C library providing interfaces for pushbuttons and two-state switches (two-state input signals).
 
 ## Features
 - Push Buttons:  
-  - f
-- Switches
+  - 3 trigger modes:
+    - TRIGGER_ON_PUSH,
+    - TRIGGER_ON_RELEASE,
+    - TRIGGER_ON_SHORT_PUSH_AND_LONG_PUSH,
+  - Possibility to enable repetition
+  - Fully configurable time slots for:
+    - debounce time,
+    - time to the first repetition,
+    - time between continuous repetitions,
+    - time defining difference between short and long push,
+  - Option for dynamically registering callbacks for each trigger source
+  - Driver interface that fully separates from driver layer
+
+- Switches:
+  - Debounce functionality
+  - Fully configurable debounce counter.
+  - Dynamically registering callbacks for switch On and OFF state
+  - Driver interface that fully separates from driver layer
+
 
 ## Usage - simplest cases
 
